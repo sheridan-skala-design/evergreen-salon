@@ -1,0 +1,1157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Evergreen Salon | Aveda Hair Salon · Golden Valley, MN</title>
+  <meta name="description" content="Evergreen Salon — Aveda hair salon in Golden Valley, MN. Low maintenance color, personalized cuts, and good vibes. 7x Nextdoor Neighborhood Favorite. Call (763) 546-6663." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400;1,500&family=Nunito+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --forest:    #2D5E3A;
+      --forest-dk: #1E4228;
+      --forest-lt: #4A8B5C;
+      --sage:      #8BAF7C;
+      --sage-lt:   #C2D4B5;
+      --cream:     #FAF8F3;
+      --warm:      #F3EDE2;
+      --linen:     #EDE7DA;
+      --dark:      #1E1E1C;
+      --charcoal:  #2E2E2A;
+      --white:     #FFFFFF;
+      --mid:       #7A7A70;
+      --taupe:     #B5AFA0;
+      --gold:      #C4A55A;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Nunito Sans', sans-serif;
+      background: var(--cream);
+      color: var(--dark);
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    /* ── NAV ── */
+    nav {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0 5%;
+      height: 68px;
+      background: rgba(30,30,28,0.95);
+      backdrop-filter: blur(10px);
+      border-bottom: 1px solid rgba(45,94,58,0.2);
+    }
+
+    .nav-logo {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.4rem;
+      font-weight: 400;
+      color: var(--white);
+      text-decoration: none;
+      letter-spacing: 0.08em;
+    }
+
+    .nav-logo .accent { color: var(--sage); font-weight: 600; }
+
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+      list-style: none;
+      align-items: center;
+    }
+
+    .nav-links a {
+      font-size: 0.75rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: rgba(255,255,255,0.5);
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.2s;
+    }
+
+    .nav-links a:hover { color: var(--sage); }
+
+    .nav-cta {
+      background: var(--forest) !important;
+      color: var(--white) !important;
+      padding: 0.5rem 1.25rem;
+      border-radius: 6px;
+      font-weight: 700 !important;
+      transition: background 0.2s !important;
+    }
+
+    .nav-cta:hover { background: var(--forest-lt) !important; }
+
+    /* ── HERO ── */
+    .hero {
+      min-height: 100vh;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      overflow: hidden;
+    }
+
+    .hero-content {
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 120px 6% 80px 8%;
+      background: var(--cream);
+    }
+
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: rgba(45,94,58,0.06);
+      border: 1px solid rgba(45,94,58,0.12);
+      border-radius: 50px;
+      padding: 0.4rem 1rem;
+      font-size: 0.65rem;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--forest);
+      margin-bottom: 2rem;
+      width: fit-content;
+    }
+
+    .hero h1 {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(2.5rem, 5vw, 3.8rem);
+      font-weight: 400;
+      line-height: 1.1;
+      color: var(--dark);
+      margin-bottom: 1.5rem;
+    }
+
+    .hero h1 em {
+      font-style: italic;
+      color: var(--forest);
+    }
+
+    .hero-desc {
+      font-size: 1.05rem;
+      color: var(--mid);
+      max-width: 440px;
+      line-height: 1.8;
+      margin-bottom: 2.5rem;
+      font-weight: 400;
+    }
+
+    .hero-actions {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: var(--forest);
+      color: var(--white);
+      padding: 0.9rem 2rem;
+      border: none;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      transition: background 0.2s, transform 0.2s;
+    }
+
+    .btn-primary:hover { background: var(--forest-dk); transform: translateY(-1px); }
+
+    .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      border: 1.5px solid var(--linen);
+      color: var(--dark);
+      padding: 0.9rem 2rem;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      transition: border-color 0.2s, color 0.2s;
+    }
+
+    .btn-outline:hover { border-color: var(--forest); color: var(--forest); }
+
+    .hero-image {
+      background:
+        linear-gradient(180deg, rgba(45,94,58,0.05) 0%, rgba(30,30,28,0.1) 100%),
+        url('https://images.pexels.com/photos/3993467/pexels-photo-3993467.jpeg?auto=compress&cs=tinysrgb&w=900&h=1200&fit=crop') center/cover no-repeat;
+    }
+
+    .hero-stats {
+      display: flex;
+      gap: 2.5rem;
+      margin-top: 3rem;
+      padding-top: 2rem;
+      border-top: 1px solid var(--linen);
+    }
+
+    .hero-stat-num {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: var(--forest);
+      line-height: 1;
+    }
+
+    .hero-stat-label {
+      font-size: 0.72rem;
+      color: var(--mid);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      font-weight: 500;
+      margin-top: 0.25rem;
+    }
+
+    /* ── PHILOSOPHY BAR ── */
+    .philosophy-bar {
+      background: var(--dark);
+      padding: 3.5rem 5%;
+      text-align: center;
+    }
+
+    .philosophy-text {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(1.2rem, 2.5vw, 1.6rem);
+      font-weight: 300;
+      font-style: italic;
+      color: rgba(255,255,255,0.7);
+      max-width: 700px;
+      margin: 0 auto;
+      line-height: 1.7;
+    }
+
+    .philosophy-text strong { color: var(--sage); font-weight: 500; }
+
+    .philosophy-source {
+      font-size: 0.7rem;
+      color: rgba(255,255,255,0.3);
+      text-transform: uppercase;
+      letter-spacing: 0.15em;
+      margin-top: 1.25rem;
+    }
+
+    /* ── SECTIONS ── */
+    section { padding: 6rem 5%; }
+
+    .label {
+      font-size: 0.65rem;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      color: var(--forest);
+      font-weight: 700;
+      margin-bottom: 0.75rem;
+    }
+
+    .heading {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(1.8rem, 3.5vw, 2.8rem);
+      font-weight: 400;
+      line-height: 1.15;
+      letter-spacing: 0.01em;
+      margin-bottom: 1rem;
+      color: var(--dark);
+    }
+
+    .heading em { font-style: italic; color: var(--forest); }
+
+    .body-text {
+      font-size: 0.95rem;
+      color: var(--mid);
+      font-weight: 400;
+      line-height: 1.85;
+      max-width: 520px;
+    }
+
+    /* ── ABOUT ── */
+    .about {
+      background: var(--white);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 5rem;
+      align-items: center;
+    }
+
+    .about-image {
+      width: 100%;
+      aspect-ratio: 4/5;
+      border-radius: 12px;
+      background:
+        linear-gradient(160deg, rgba(45,94,58,0.08), rgba(196,165,90,0.06)),
+        url('https://images.pexels.com/photos/3992874/pexels-photo-3992874.jpeg?auto=compress&cs=tinysrgb&w=700&h=900&fit=crop') center/cover no-repeat;
+      position: relative;
+    }
+
+    .about-image::after {
+      content: '';
+      position: absolute;
+      bottom: -12px; right: -12px;
+      width: 60%;
+      height: 60%;
+      border: 2px solid var(--forest);
+      border-radius: 12px;
+      opacity: 0.1;
+      z-index: -1;
+    }
+
+    .about-highlights {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.25rem;
+      margin-top: 2rem;
+    }
+
+    .about-highlight {
+      padding: 1rem;
+      background: var(--cream);
+      border-radius: 8px;
+      border-left: 3px solid var(--forest);
+    }
+
+    .about-highlight-title {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--dark);
+      margin-bottom: 0.25rem;
+    }
+
+    .about-highlight-text {
+      font-size: 0.78rem;
+      color: var(--mid);
+      font-weight: 400;
+      line-height: 1.5;
+    }
+
+    /* ── SERVICES ── */
+    .services {
+      background: var(--cream);
+    }
+
+    .services-header {
+      text-align: center;
+      max-width: 600px;
+      margin: 0 auto 3.5rem;
+    }
+
+    .services-header .body-text { margin: 0 auto; }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .service-card {
+      background: var(--white);
+      border-radius: 12px;
+      padding: 2.5rem 2rem;
+      border: 1px solid rgba(45,94,58,0.05);
+      transition: transform 0.2s, box-shadow 0.2s, border-color 0.2s;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .service-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 40px rgba(30,30,28,0.06);
+      border-color: rgba(45,94,58,0.15);
+    }
+
+    .service-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--forest), var(--sage));
+      opacity: 0;
+      transition: opacity 0.2s;
+    }
+
+    .service-card:hover::before { opacity: 1; }
+
+    .service-icon {
+      font-size: 2rem;
+      margin-bottom: 1.25rem;
+    }
+
+    .service-name {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.2rem;
+      font-weight: 600;
+      color: var(--dark);
+      margin-bottom: 0.5rem;
+    }
+
+    .service-desc {
+      font-size: 0.82rem;
+      color: var(--mid);
+      line-height: 1.7;
+      font-weight: 400;
+    }
+
+    .service-note {
+      margin-top: 1rem;
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--forest);
+      letter-spacing: 0.04em;
+    }
+
+    /* ── STYLISTS ── */
+    .stylists {
+      background: var(--white);
+    }
+
+    .stylists-header {
+      text-align: center;
+      max-width: 600px;
+      margin: 0 auto 3.5rem;
+    }
+
+    .stylists-header .body-text { margin: 0 auto; }
+
+    .stylists-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1.5rem;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .stylist-card {
+      text-align: center;
+      padding: 2rem 1.5rem;
+      border-radius: 12px;
+      border: 1px solid rgba(45,94,58,0.05);
+      background: var(--cream);
+      transition: transform 0.2s, border-color 0.2s;
+    }
+
+    .stylist-card:hover {
+      transform: translateY(-3px);
+      border-color: rgba(45,94,58,0.2);
+    }
+
+    .stylist-avatar {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      margin: 0 auto 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.8rem;
+      background: linear-gradient(135deg, var(--forest), var(--sage));
+      color: var(--white);
+    }
+
+    .stylist-name {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.2rem;
+      font-weight: 600;
+      color: var(--dark);
+      margin-bottom: 0.35rem;
+    }
+
+    .stylist-role {
+      font-size: 0.72rem;
+      color: var(--forest);
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      font-weight: 600;
+      margin-bottom: 0.5rem;
+    }
+
+    .stylist-desc {
+      font-size: 0.78rem;
+      color: var(--mid);
+      line-height: 1.6;
+    }
+
+    /* ── WHY SECTION ── */
+    .why {
+      background: var(--dark);
+      color: var(--white);
+    }
+
+    .why-header {
+      text-align: center;
+      max-width: 600px;
+      margin: 0 auto 3.5rem;
+    }
+
+    .why-header .label { color: var(--sage); }
+    .why-header .heading { color: var(--white); }
+    .why-header .heading em { color: var(--sage); }
+    .why-header .body-text { color: rgba(255,255,255,0.45); margin: 0 auto; }
+
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1.5rem;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .why-card {
+      background: rgba(255,255,255,0.03);
+      border: 1px solid rgba(255,255,255,0.06);
+      border-radius: 10px;
+      padding: 2rem 1.5rem;
+      text-align: center;
+      transition: border-color 0.2s, background 0.2s;
+    }
+
+    .why-card:hover {
+      border-color: rgba(45,94,58,0.4);
+      background: rgba(45,94,58,0.05);
+    }
+
+    .why-icon { font-size: 2rem; margin-bottom: 1rem; }
+
+    .why-title {
+      font-size: 0.9rem;
+      font-weight: 700;
+      color: var(--white);
+      margin-bottom: 0.5rem;
+    }
+
+    .why-desc {
+      font-size: 0.78rem;
+      color: rgba(255,255,255,0.4);
+      line-height: 1.7;
+      font-weight: 400;
+    }
+
+    /* ── GALLERY ── */
+    .gallery {
+      background: var(--cream);
+    }
+
+    .gallery-header {
+      text-align: center;
+      max-width: 550px;
+      margin: 0 auto 3rem;
+    }
+
+    .gallery-header .body-text { margin: 0 auto; }
+
+    .gallery-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 1rem;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .gallery-item {
+      aspect-ratio: 1;
+      border-radius: 10px;
+      overflow: hidden;
+      position: relative;
+      cursor: pointer;
+    }
+
+    .gallery-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.4s;
+    }
+
+    .gallery-item:hover img { transform: scale(1.08); }
+
+    .gallery-item::after {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, transparent 50%, rgba(30,30,28,0.35) 100%);
+      opacity: 0;
+      transition: opacity 0.3s;
+    }
+
+    .gallery-item:hover::after { opacity: 1; }
+
+    .gallery-item:first-child {
+      grid-column: span 2;
+      grid-row: span 2;
+    }
+
+    /* ── REVIEWS ── */
+    .reviews {
+      background: var(--white);
+    }
+
+    .reviews-header {
+      text-align: center;
+      max-width: 550px;
+      margin: 0 auto 3rem;
+    }
+
+    .reviews-header .body-text { margin: 0 auto; }
+
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .review-card {
+      background: var(--cream);
+      border-radius: 10px;
+      padding: 2rem;
+      border: 1px solid rgba(45,94,58,0.05);
+    }
+
+    .review-stars {
+      color: var(--gold);
+      font-size: 0.85rem;
+      margin-bottom: 1rem;
+      letter-spacing: 0.1em;
+    }
+
+    .review-text {
+      font-size: 0.88rem;
+      color: var(--dark);
+      line-height: 1.75;
+      font-weight: 400;
+      font-style: italic;
+      margin-bottom: 1.25rem;
+    }
+
+    .review-author {
+      font-size: 0.75rem;
+      color: var(--mid);
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+
+    .review-source {
+      font-size: 0.68rem;
+      color: var(--taupe);
+      font-weight: 400;
+    }
+
+    /* ── AVEDA BANNER ── */
+    .aveda-banner {
+      background: linear-gradient(135deg, var(--forest-dk) 0%, var(--forest) 50%, var(--forest-lt) 100%);
+      text-align: center;
+      padding: 5rem 5%;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .aveda-banner::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: radial-gradient(circle at 30% 50%, rgba(255,255,255,0.05), transparent 50%);
+    }
+
+    .aveda-banner > * { position: relative; z-index: 1; }
+
+    .aveda-banner .heading {
+      color: var(--white);
+      margin-bottom: 0.75rem;
+    }
+
+    .aveda-banner .heading em { color: rgba(255,255,255,0.75); }
+
+    .aveda-banner .body-text {
+      color: rgba(255,255,255,0.65);
+      margin: 0 auto 2.5rem;
+      max-width: 500px;
+    }
+
+    .btn-white {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      background: var(--white);
+      color: var(--forest-dk);
+      padding: 1rem 2.5rem;
+      border: none;
+      border-radius: 8px;
+      text-decoration: none;
+      font-size: 0.85rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+
+    .btn-white:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 30px rgba(0,0,0,0.2);
+    }
+
+    /* ── CONTACT ── */
+    .contact {
+      background: var(--cream);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 4rem;
+      align-items: start;
+    }
+
+    .contact-info { padding-top: 0.5rem; }
+
+    .contact-methods {
+      display: flex;
+      flex-direction: column;
+      gap: 1.5rem;
+      margin-top: 2rem;
+    }
+
+    .contact-method {
+      display: flex;
+      gap: 1rem;
+      align-items: flex-start;
+    }
+
+    .contact-method-icon {
+      width: 40px;
+      height: 40px;
+      background: rgba(45,94,58,0.06);
+      border-radius: 8px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.1rem;
+      flex-shrink: 0;
+    }
+
+    .contact-method-label {
+      font-size: 0.72rem;
+      font-weight: 600;
+      color: var(--mid);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 0.15rem;
+    }
+
+    .contact-method-value {
+      font-size: 0.95rem;
+      color: var(--dark);
+      font-weight: 500;
+    }
+
+    .contact-method-value a {
+      color: var(--forest);
+      text-decoration: none;
+    }
+
+    .contact-method-value a:hover { text-decoration: underline; }
+
+    .contact-social {
+      display: flex;
+      gap: 0.75rem;
+      margin-top: 2rem;
+    }
+
+    .social-link {
+      width: 40px;
+      height: 40px;
+      border-radius: 8px;
+      background: var(--forest);
+      color: var(--white);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      font-size: 1rem;
+      transition: background 0.2s;
+    }
+
+    .social-link:hover { background: var(--forest-dk); }
+
+    .contact-map {
+      width: 100%;
+      height: 400px;
+      border-radius: 12px;
+      overflow: hidden;
+      border: 1px solid var(--linen);
+    }
+
+    .contact-map iframe {
+      width: 100%;
+      height: 100%;
+      border: 0;
+    }
+
+    /* ── FOOTER ── */
+    footer {
+      background: var(--dark);
+      color: rgba(255,255,255,0.4);
+      text-align: center;
+      padding: 2.5rem 5%;
+      font-size: 0.78rem;
+    }
+
+    footer a {
+      color: var(--sage);
+      text-decoration: none;
+    }
+
+    footer a:hover { text-decoration: underline; }
+
+    /* ── MOBILE ── */
+    @media (max-width: 900px) {
+      .hero { grid-template-columns: 1fr; }
+      .hero-image { min-height: 50vh; }
+      .hero-content { padding: 100px 6% 60px; }
+      .hero-stats { gap: 1.5rem; }
+      .about { grid-template-columns: 1fr; gap: 2.5rem; }
+      .about-image { max-height: 400px; }
+      .services-grid { grid-template-columns: 1fr 1fr; }
+      .stylists-grid { grid-template-columns: 1fr 1fr; }
+      .why-grid { grid-template-columns: 1fr 1fr; }
+      .gallery-grid { grid-template-columns: repeat(2, 1fr); }
+      .gallery-item:first-child { grid-column: span 2; grid-row: span 1; }
+      .reviews-grid { grid-template-columns: 1fr; }
+      .contact { grid-template-columns: 1fr; }
+      .nav-links { display: none; }
+    }
+
+    @media (max-width: 600px) {
+      .hero-stats { flex-direction: column; gap: 1rem; }
+      .services-grid { grid-template-columns: 1fr; }
+      .stylists-grid { grid-template-columns: 1fr; }
+      .why-grid { grid-template-columns: 1fr; }
+      .gallery-grid { grid-template-columns: 1fr 1fr; }
+      .gallery-item:first-child { grid-column: span 1; }
+      .about-highlights { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav>
+    <a href="#" class="nav-logo"><span class="accent">Evergreen</span> Salon</a>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#services">Services</a></li>
+      <li><a href="#stylists">Stylists</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#reviews">Reviews</a></li>
+      <li><a href="#contact">Contact</a></li>
+      <li><a href="tel:7635466663" class="nav-cta">Book Now</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <div class="hero-badge">&#127793; 7x Nextdoor Neighborhood Favorite</div>
+      <h1>Low Maintenance Color. Personalized Cuts. <em>Good Vibes.</em></h1>
+      <p class="hero-desc">An Aveda salon in the heart of Golden Valley. Personalized hair care from stylists who take the time to understand your style, your hair, and your life.</p>
+      <div class="hero-actions">
+        <a href="tel:7635466663" class="btn-primary">&#128222; (763) 546-6663</a>
+        <a href="#services" class="btn-outline">Our Services</a>
+      </div>
+      <div class="hero-stats">
+        <div>
+          <div class="hero-stat-num">7x</div>
+          <div class="hero-stat-label">Neighborhood Favorite</div>
+        </div>
+        <div>
+          <div class="hero-stat-num">100%</div>
+          <div class="hero-stat-label">Facebook Recommend</div>
+        </div>
+        <div>
+          <div class="hero-stat-num">4.5</div>
+          <div class="hero-stat-label">Star Rating</div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-image"></div>
+  </section>
+
+  <!-- PHILOSOPHY -->
+  <div class="philosophy-bar">
+    <p class="philosophy-text">"Inspired by nature, the stylists at Evergreen are committed to keeping you <strong>fresh and renewed</strong> throughout every season of life."</p>
+    <p class="philosophy-source">Our Philosophy</p>
+  </div>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="about-image"></div>
+    <div>
+      <p class="label">Our Story</p>
+      <h2 class="heading">A Golden Valley <em>Staple</em></h2>
+      <p class="body-text">Evergreen Salon has deep roots in the Golden Valley community. What started as City Looks Salon has evolved into the nature-inspired, Aveda-powered studio it is today -- but the commitment to personal, attentive care has never changed.</p>
+      <p class="body-text" style="margin-top:1rem;">Our independent stylists each bring their own expertise and personality to the chair. Whether you're looking for a subtle refresh or a bold transformation, you'll find a stylist here who gets you.</p>
+      <div class="about-highlights">
+        <div class="about-highlight">
+          <div class="about-highlight-title">Aveda Salon</div>
+          <div class="about-highlight-text">Plant-powered products that are better for your hair and the planet</div>
+        </div>
+        <div class="about-highlight">
+          <div class="about-highlight-title">Independent Stylists</div>
+          <div class="about-highlight-text">Each stylist brings unique specialties and a personal touch</div>
+        </div>
+        <div class="about-highlight">
+          <div class="about-highlight-title">Community Rooted</div>
+          <div class="about-highlight-text">Neighborhood Favorite in Briarwood and Regent for 7 straight years</div>
+        </div>
+        <div class="about-highlight">
+          <div class="about-highlight-title">Wheelchair Accessible</div>
+          <div class="about-highlight-text">Our space is fully accessible and welcoming to everyone</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section class="services" id="services">
+    <div class="services-header">
+      <p class="label">Services</p>
+      <h2 class="heading">Hair Care for <em>Every Season</em></h2>
+      <p class="body-text">From effortless color to precision cuts, every service uses Aveda products and comes with the personal attention you deserve.</p>
+    </div>
+    <div class="services-grid">
+      <div class="service-card">
+        <div class="service-icon">&#127912;</div>
+        <div class="service-name">Color Services</div>
+        <p class="service-desc">Full color, highlights, balayage, and our signature low-maintenance color that grows out beautifully. Perfect color every time.</p>
+        <div class="service-note">Consult your stylist for pricing</div>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">&#9986;&#65039;</div>
+        <div class="service-name">Haircuts & Styling</div>
+        <p class="service-desc">Personalized cuts for men and women. Your stylist considers your face shape, hair texture, and lifestyle to create a look that works for you.</p>
+        <div class="service-note">Consult your stylist for pricing</div>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">&#10024;</div>
+        <div class="service-name">Keratin Treatments</div>
+        <p class="service-desc">Smooth, frizz-free results that last for months. Dramatically reduces styling time while keeping your hair healthy and natural-looking.</p>
+        <div class="service-note">Consult your stylist for pricing</div>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">&#128134;</div>
+        <div class="service-name">Blowouts & Updos</div>
+        <p class="service-desc">Whether it's a polished blowout for date night or an elegant updo for a special event, we'll make sure you look stunning.</p>
+        <div class="service-note">Consult your stylist for pricing</div>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">&#127800;</div>
+        <div class="service-name">Waxing</div>
+        <p class="service-desc">Professional facial and body waxing services using gentle, effective products. Quick appointments with lasting results.</p>
+        <div class="service-note">Consult your stylist for pricing</div>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">&#128167;</div>
+        <div class="service-name">Color Correction</div>
+        <p class="service-desc">Had a color mishap? Our experienced colorists specialize in corrective services to get your hair back to where you want it.</p>
+        <div class="service-note">Consult your stylist for pricing</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STYLISTS -->
+  <section class="stylists" id="stylists">
+    <div class="stylists-header">
+      <p class="label">Our Team</p>
+      <h2 class="heading">Meet Your <em>Stylists</em></h2>
+      <p class="body-text">Independent professionals who chose Evergreen because they believe in personal attention, quality products, and making you feel amazing.</p>
+    </div>
+    <div class="stylists-grid">
+      <div class="stylist-card">
+        <div class="stylist-avatar">M</div>
+        <div class="stylist-name">Michelle</div>
+        <div class="stylist-role">Salon Manager</div>
+        <p class="stylist-desc">Years of experience in cuts and color. Known for her consistency and warm, welcoming chair-side manner.</p>
+      </div>
+      <div class="stylist-card">
+        <div class="stylist-avatar">R</div>
+        <div class="stylist-name">Renee</div>
+        <div class="stylist-role">Senior Stylist</div>
+        <p class="stylist-desc">A long-time Evergreen stylist with a loyal following. Trusted by clients who've been coming back for years.</p>
+      </div>
+      <div class="stylist-card">
+        <div class="stylist-avatar">T</div>
+        <div class="stylist-name">Terra</div>
+        <div class="stylist-role">Stylist</div>
+        <p class="stylist-desc">Especially great with long hair. Highly recommended by clients for her attention to detail and creative eye.</p>
+      </div>
+      <div class="stylist-card">
+        <div class="stylist-avatar">G</div>
+        <div class="stylist-name">Grey</div>
+        <div class="stylist-role">Stylist</div>
+        <p class="stylist-desc">Bringing fresh perspective and modern techniques to the Evergreen team. Book a consultation to find your look.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- WHY EVERGREEN -->
+  <section class="why">
+    <div class="why-header">
+      <p class="label">Why Evergreen</p>
+      <h2 class="heading">More Than Just a <em>Hair Salon</em></h2>
+      <p class="body-text">There's a reason this community has voted us their favorite -- seven years running.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-card">
+        <div class="why-icon">&#127807;</div>
+        <div class="why-title">Aveda Products</div>
+        <p class="why-desc">Plant-powered, cruelty-free products that deliver results without compromise. Better for you, better for the earth.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">&#128149;</div>
+        <div class="why-title">Personal Attention</div>
+        <p class="why-desc">No assembly-line haircuts. Your stylist takes the time to listen, consult, and deliver exactly what you envision.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">&#127942;</div>
+        <div class="why-title">Award-Winning</div>
+        <p class="why-desc">7 consecutive Nextdoor Neighborhood Favorite awards across Briarwood and Regent neighborhoods.</p>
+      </div>
+      <div class="why-card">
+        <div class="why-icon">&#128587;</div>
+        <div class="why-title">Good Vibes Only</div>
+        <p class="why-desc">A relaxed, friendly atmosphere where you'll leave feeling refreshed -- inside and out. This is your happy place.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="gallery" id="gallery">
+    <div class="gallery-header">
+      <p class="label">Our Work</p>
+      <h2 class="heading">Fresh Looks & <em>Happy Clients</em></h2>
+      <p class="body-text">Every style is as unique as the person wearing it. Here's a glimpse of the magic that happens at Evergreen.</p>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item">
+        <img src="https://images.pexels.com/photos/3993449/pexels-photo-3993449.jpeg?auto=compress&cs=tinysrgb&w=800&h=800&fit=crop" alt="Hair styling at salon" />
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.pexels.com/photos/3065209/pexels-photo-3065209.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop" alt="Beautiful hair color result" />
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.pexels.com/photos/3993467/pexels-photo-3993467.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop" alt="Salon interior" />
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.pexels.com/photos/3992874/pexels-photo-3992874.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop" alt="Stylist at work" />
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.pexels.com/photos/3738339/pexels-photo-3738339.jpeg?auto=compress&cs=tinysrgb&w=400&h=400&fit=crop" alt="Hair transformation" />
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="reviews" id="reviews">
+    <div class="reviews-header">
+      <p class="label">Reviews</p>
+      <h2 class="heading">What Our Clients <em>Are Saying</em></h2>
+      <p class="body-text">100% recommendation rate on Facebook. 4.5 stars on BestProsInTown. 7 years as a Nextdoor Neighborhood Favorite.</p>
+    </div>
+    <div class="reviews-grid">
+      <div class="review-card">
+        <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p class="review-text">"I've seen a couple of stylists there and have always been happy. They fit me in, fixed me up, and I'm lookin' good!"</p>
+        <div class="review-author">Golden Valley Client</div>
+        <div class="review-source">Nextdoor</div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p class="review-text">"Both Michelle and Renee have been cutting my hair for many years. I am always pleased with the results. Wouldn't go anywhere else."</p>
+        <div class="review-author">Longtime Client</div>
+        <div class="review-source">Nextdoor</div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">&#9733;&#9733;&#9733;&#9733;&#9733;</div>
+        <p class="review-text">"Terra did a really great job! I couldn't be happier! Highly recommend her, especially if you have long hair. Amazing work from start to finish."</p>
+        <div class="review-author">Happy Client</div>
+        <div class="review-source">BestProsInTown</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA BANNER -->
+  <div class="aveda-banner">
+    <h2 class="heading">Ready for Your <em>Next Look?</em></h2>
+    <p class="body-text">Call to book with your favorite stylist or schedule a consultation. Walk-ins welcome when available.</p>
+    <a href="tel:7635466663" class="btn-white">&#128222; Call (763) 546-6663</a>
+  </div>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="contact-info">
+      <p class="label">Visit Us</p>
+      <h2 class="heading">Find Us in <em>Golden Valley</em></h2>
+      <p class="body-text">Conveniently located on Duluth Street. Plenty of parking available.</p>
+      <div class="contact-methods">
+        <div class="contact-method">
+          <div class="contact-method-icon">&#128205;</div>
+          <div>
+            <div class="contact-method-label">Address</div>
+            <div class="contact-method-value">5637 Duluth St<br>Golden Valley, MN 55422</div>
+          </div>
+        </div>
+        <div class="contact-method">
+          <div class="contact-method-icon">&#128222;</div>
+          <div>
+            <div class="contact-method-label">Phone</div>
+            <div class="contact-method-value"><a href="tel:7635466663">(763) 546-6663</a></div>
+          </div>
+        </div>
+        <div class="contact-method">
+          <div class="contact-method-icon">&#128231;</div>
+          <div>
+            <div class="contact-method-label">Email</div>
+            <div class="contact-method-value"><a href="mailto:evergreensalongv@gmail.com">evergreensalongv@gmail.com</a></div>
+          </div>
+        </div>
+        <div class="contact-method">
+          <div class="contact-method-icon">&#128197;</div>
+          <div>
+            <div class="contact-method-label">Hours</div>
+            <div class="contact-method-value">Mon - Thu: 8:00 AM - 9:00 PM<br>Fri: 9:00 AM - 4:00 PM<br>Sat: 8:00 AM - 5:00 PM<br>Sun: Closed</div>
+          </div>
+        </div>
+      </div>
+      <div class="contact-social">
+        <a href="https://www.facebook.com/evergreensalongv/" class="social-link" aria-label="Facebook">f</a>
+        <a href="https://www.instagram.com/evergreensalongv/" class="social-link" aria-label="Instagram">&#9679;</a>
+      </div>
+    </div>
+    <div class="contact-map">
+      <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2821.5!2d-93.3750!3d44.9850!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x52b333e4e4e4e4e5%3A0xabcdef1234567890!2s5637%20Duluth%20St%2C%20Golden%20Valley%2C%20MN%2055422!5e0!3m2!1sen!2sus!4v1" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>&copy; 2026 Evergreen Salon. All rights reserved. &nbsp;|&nbsp; 5637 Duluth St, Golden Valley, MN 55422 &nbsp;|&nbsp; <a href="tel:7635466663">(763) 546-6663</a></p>
+    <p style="margin-top:0.5rem; font-size:0.7rem; opacity:0.5;">Website designed by <a href="#">Sheridan Skala Design</a></p>
+  </footer>
+
+</body>
+</html>
